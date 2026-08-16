@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Israel.dgi | Video Editor Portfolio</title>
+    <!-- Tailwind CSS for modern layout architecture -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for custom aesthetic UI icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #161513;
+            color: #e6e4e0;
+        }
+        .custom-card {
+            background-color: #1e1d1a;
+            border: 1px solid #2b2926;
+        }
+
+        .accent-text {
+            color: #00ffd1;
+        }
+        .accent-bg {
+            background-color: #00ffd1;
+        }
+        /* Video Container Aspect Ratio Fixes */
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 Widescreen Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+        }
+        .video-wrapper video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+        }
+        .short-wrapper {
+            position: relative;
+            padding-bottom: 177.77%; /* 9:16 Vertical Aspect Ratio for Shorts/Reels */
+            height: 0;
+            overflow: hidden;
+        }
+        .short-wrapper video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-teal-500 selection:text-black">
+
+
+    <!-- Header Navigation Section -->
+    <header class="max-w-6xl mx-auto px-6 py-6 flex justify-between items-center">
+        <!-- Branding elements and toggle button removed per customization request -->
+    </header>
+
+    <!-- Hero / Introduction Section -->
+    <section class="max-w-6xl mx-auto px-6 pt-4 pb-12">
+        <!-- Main title aligned to the left -->
+        <div class="text-left mb-16">
+            <h1 class="text-6xl md:text-8xl font-black text-white leading-tight tracking-tight uppercase">
+                Portfolio
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 font-medium tracking-widest uppercase mt-2">
+                Video Editor | Israel.dgi
+            </p>
+        </div>
+        
+        <!-- About Section (English Only with Side-Aligned Software Icons) -->
+        <div class="border-t border-neutral-800 pt-12">
+
+            <!-- Headers row: About and Softwares side-by-side -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-baseline mb-8">
+                <div class="md:col-span-8">
+                    <h2 class="text-4xl md:text-5xl font-black text-white tracking-tight uppercase">About</h2>
+                </div>
+                <div class="md:col-span-4 hidden md:block">
+                    <h3 class="text-sm font-bold tracking-widest text-gray-500 uppercase">SOFTWARES</h3>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 text-base md:text-lg leading-relaxed text-gray-300">
+                <!-- English Description Paragraph -->
+                <div class="md:col-span-8">
+                    <p class="mb-6">
+                        The following projects were developed between <strong class="text-white font-semibold">2025 and 2026</strong>, marking my professional experience as a <strong class="text-white font-semibold">Video Editor</strong>.
+                    </p>
+                    <p class="mb-6">
+                        These projects displays my <strong class="text-white font-semibold">creative, professional, and diverse</strong> editing and storytelling skills.
+                    </p>
+
+                    <p>
+                        By aligning my creative editing with professional standards, the final render becomes a video worth your time, able to fit your goals, you story and vision.
+                    </p>
+                </div>
+
+                <!-- Softwares Section Displaying Pure Stylized Icons Aligned with the text -->
+                <div class="md:col-span-4 flex flex-col justify-start">
+                    <!-- Mobile view title fallback -->
+                    <div class="block md:hidden mb-4">
+                        <h3 class="text-sm font-bold tracking-widest text-gray-500 uppercase">SOFTWARES</h3>
+                    </div>
+                    <div class="flex gap-4">
+                        <!-- Custom SVG/Icon Frame for DaVinci Resolve -->
+                        <div class="w-16 h-16 rounded-md custom-card flex items-center justify-center group relative hover:border-amber-500 transition-colors" title="DaVinci Resolve">
+                            <svg class="w-10 h-10" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="32" r="14" fill="#FF4B4B" />
+                                <circle cx="32" cy="64" r="14" fill="#00A3FF" />
+                                <circle cx="68" cy="64" r="14" fill="#FFB800" />
+                                <circle cx="50" cy="52" r="8" fill="#e6e4e0" opacity="0.15" />
+
+                            </svg>
+                        </div>
+                        <!-- Custom SVG/Icon Frame for CapCut -->
+                        <div class="w-16 h-16 rounded-md custom-card flex items-center justify-center group relative hover:border-teal-400 transition-colors" title="CapCut">
+                            <div class="w-10 h-10 relative flex items-center justify-center">
+                                <div class="w-7 h-7 border-4 border-white rounded-sm rotate-45 flex items-center justify-center before:content-[''] before:w-2 before:h-2 before:bg-white before:rounded-full"></div>
+                                <div class="absolute w-2 h-4 bg-[#00ffd1] rounded-sm top-1 right-1 -rotate-45"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Structured Showcase Section -->
+    <section id="portfolio" class="max-w-6xl mx-auto px-6 py-12">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between border-b border-neutral-800 pb-4 mb-8 gap-4">
+            <div>
+
+                <!-- Video Showcase Title small, gray, and uppercase -->
+                <h2 class="text-sm font-semibold tracking-widest text-gray-500 uppercase">VIDEO SHOWCASE</h2>
+            </div>
+
+            <!-- Centralized Master Google Drive Link -->
+            <a href="https://drive.google.com/drive/folders/1GyIUCbc2KNYoNxlDKehDBHHicUgx664i?usp=sharing" target="_blank" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-[#1e1d1a] text-sm text-gray-200 font-medium hover:border-teal-400 border border-transparent transition-all shadow-md">
+                <i class="fa-brands fa-google-drive text-lg text-amber-400"></i>
+                <span>Full Google Drive Portfolio</span>
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gray-500 ml-1"></i>
+            </a>
+        </div>
+
+        <!-- GRID ONE: Long-Form Horizontal Previews (Updated to 2 videos per line) -->
+        <div class="mb-16">
+            <div class="flex justify-between items-end border-b border-neutral-900 pb-2 mb-6">
+                <div>
+                    <h3 class="text-3xl font-black text-white tracking-tight">Horizontal Videos</h3>
+                    <p class="text-sm font-semibold text-gray-400 mt-1">Long-form - YouTube</p>
+                </div>
+
+                <!-- Inline Right-Aligned Google Drive Folder Link -->
+                <a href="https://drive.google.com/drive/folders/1xjg5jQJCMyjVSM4L0nyOyU6451S-KhK6?usp=sharing" target="_blank" class="text-xs text-gray-400 hover:text-white transition-colors flex items-center gap-1.5 font-medium pb-1" title="View Widescreen Masters Folder">
+                    <i class="fa-brands fa-google-drive text-sm text-amber-400"></i> Folder Link <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                </a>
+            </div>
+            
+            <!-- 2 Videos Per Line Layout for Horizontal Videos -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-5xl mx-auto">
+                <!-- Horizontal Snippet 1 -->
+                <div class="custom-card rounded-md overflow-hidden flex flex-col justify-between shadow-lg">
+                    <div class="video-wrapper bg-black">
+                        <video autoplay loop muted playsinline preload="metadata">
+                            <source src="assets/showcases/horizontalsv/Eunicebyisrael.mp4" type="video/mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <!-- Horizontal Snippet 2 -->
+                <div class="custom-card rounded-md overflow-hidden flex flex-col justify-between shadow-lg">
+
+                    <div class="video-wrapper bg-black">
+                        <video autoplay loop muted playsinline preload="metadata">
+                            <source src="assets/showcases/horizontalsv/Jeffpicturesbyisrael.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <!-- Horizontal Snippet 3 -->
+                <div class="custom-card rounded-md overflow-hidden flex flex-col justify-between shadow-lg">
+                    <div class="video-wrapper bg-black">
+                        <video autoplay loop muted playsinline preload="metadata">
+                            <source src="assets/showcases/horizontalsv/Neevsbyisrael.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <!-- Horizontal Snippet 4 -->
+                <div class="custom-card rounded-md overflow-hidden flex flex-col justify-between shadow-lg">
+                    <div class="video-wrapper bg-black">
+
+                        <video autoplay loop muted playsinline preload="metadata">
+                            <source src="assets/showcases/horizontalsv/Twinsmediabyisrael.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- GRID TWO: Short-Form Vertical Previews (3-column layout retained) -->
+        <div>
+            <div class="flex justify-between items-end border-b border-neutral-900 pb-2 mb-6">
+                <div>
+                    <h3 class="text-3xl font-black text-white tracking-tight">Vertical Videos</h3>
+                    <p class="text-sm font-semibold text-gray-400 mt-1">Short-form - Youtube - Reels - Tiktok</p>
+                </div>
+                <!-- Inline Right-Aligned Google Drive Folder Link -->
+                <a href="https://drive.google.com/drive/folders/1ofDfUQk2mcclD8fLbqv-xRyD2oa547e6?usp=sharing" target="_blank" class="text-xs text-gray-400 hover:text-white transition-colors flex items-center gap-1.5 font-medium pb-1" title="View Vertical Mobile Masters Folder">
+                    <i class="fa-brands fa-google-drive text-sm text-amber-400"></i> Folder Link <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                </a>
+
+            </div>
+            
+            <!-- 3 Videos Per Line Grid Layout for Vertical Videos -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                <!-- Vertical Snippet 1 -->
+                <div class="custom-card rounded-md overflow-hidden flex flex-col justify-between shadow-lg">
+                    <div class="short-wrapper bg-neutral-900">
+                        <video autoplay loop muted playsinline preload="metadata">
+                            <source src="assets/showcases/verticalsv/Bhpbyisrael.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <!-- Vertical Snippet 2 -->
+                <div class="custom-card rounded-md overflow-hidden flex flex-col justify-between shadow-lg">
+                    <div class="short-wrapper bg-neutral-900">
+                        <video autoplay loop muted playsinline preload="metadata">
+                            <source src="assets/showcases/verticalsv/MoebyIsrael.mp4" type="video/mp4">
+                        </video>
+
+                    </div>
+                </div>
+
+                <!-- Vertical Snippet 3 -->
+                <div class="custom-card rounded-md overflow-hidden flex flex-col justify-between shadow-lg">
+                    <div class="short-wrapper bg-neutral-900">
+                        <video autoplay loop muted playsinline preload="metadata">
+                            <source src="assets/showcases/verticalsv/Skineabyisrael.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Re-Architected Footer -->
+    <footer class="max-w-6xl mx-auto px-6 pt-16 pb-20 border-t border-neutral-800 mt-16">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
+            <!-- Left Side: Thank You Header and Subtitle configured on one line -->
+
+            <div class="md:col-span-5 flex flex-col justify-end min-h-[90px]">
+                <h2 class="text-4xl md:text-5xl font-black text-white tracking-tight uppercase whitespace-nowrap">
+                    Thank You!
+                </h2>
+                <p class="text-sm font-semibold text-gray-400 mt-2 whitespace-nowrap">
+                    You can contact me through these channels
+                </p>
+            </div>
+            
+            <!-- Right Side: Descriptive Links Matrix Grid -->
+            <div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-gray-400">
+                <a href="https://www.instagram.com/israeldgiu" target="https://www.instagram.com/israeldgiu" class="flex items-center gap-3 p-3 rounded-md bg-[#1e1d1a] border border-neutral-900 hover:border-neutral-700 hover:text-white transition-all group">
+                    <i class="fa-brands fa-instagram text-lg group-hover:text-pink-500 transition-colors"></i>
+                    <span>@israel.dgi</span>
+                </a>
+                <a href="https://www.tiktok.com/@israel.dgi" target="https://www.tiktok.com/@israel.dgi" class="flex items-center gap-3 p-3 rounded-md bg-[#1e1d1a] border border-neutral-900 hover:border-neutral-700 hover:text-white transition-all group">
+                    <i class="fa-brands fa-tiktok text-lg group-hover:text-cyan-400 transition-colors"></i>
+                    <span>@israel.dgi</span>
+                </a>
+
+                <a href="https://www.facebook.com/profile.php?id=61586181363906" target="https://www.facebook.com/profile.php?id=61586181363906" class="flex items-center gap-3 p-3 rounded-md bg-[#1e1d1a] border border-neutral-900 hover:border-neutral-700 hover:text-white transition-all group">
+                    <i class="fa-brands fa-facebook text-lg group-hover:text-blue-500 transition-colors"></i>
+                    <span>Israel.dgi</span>
+                </a>
+                <a href="mailto:israeldagui32607@gmail.com" class="flex items-center gap-3 p-3 rounded-md bg-[#1e1d1a] border border-neutral-900 hover:border-neutral-700 hover:text-white transition-all group">
+                    <i class="fa-solid fa-envelope text-lg group-hover:text-amber-400 transition-colors"></i>
+                    <span>israeldgiu@gmail.com</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+
